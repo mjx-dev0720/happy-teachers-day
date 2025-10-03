@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+node_modules/
+.vscode/
+*.log
+*.bak
+.idea/
+.env
+
+# Windows thumbnail cache
+ehthumbs.db
+
+# OneDrive files
+~$*
